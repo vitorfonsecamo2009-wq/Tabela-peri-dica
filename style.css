@@ -1,0 +1,81 @@
+.borda{
+    border-style: solid;
+    text-align: center;
+    border-radius: 10%;
+    background-color: black;
+}
+td{
+    width: 5%;
+    height: 8vh;
+    transition: 0.5s;
+}
+body{
+    background-color: black;
+    color: white;
+}
+div{
+  text-align: left;
+  font-size: 30px;
+}
+table{
+margin: auto;
+width: 90%;
+}
+h1{
+  text-align: center;
+  font-size: 50px;
+}
+h2{
+  font-size: 35px;
+}
+p{
+  text-align: center;
+  font-size: 30px;
+}
+.nao_metais{
+  color: greenyellow;
+  box-shadow: 0 0 10px greenyellow;  
+}
+.gas_nobre{
+  color: royalblue;
+  box-shadow: 0 0 10px royalblue;  
+}
+.metais_alcalinos{
+  color: orange;
+  box-shadow: 0 0 10px orange;  
+}
+.metais_alcalinos_terrosos{
+  color: yellow;
+  box-shadow: 0 0 10px yellow;  
+}
+.semi_metais{
+  color: mediumseagreen;
+  box-shadow: 0 0 10px mediumseagreen;  
+}
+.halogenios{
+  color: aquamarine;
+  box-shadow: 0 0 10px aquamarine;  
+}
+.outros_metais{
+  color: cadetblue;
+  box-shadow: 0 0 10px cadetblue;  
+}
+.metais_transicao{
+  color: palevioletred;
+  box-shadow: 0 0 10px palevioletred;  
+}
+.lantanídeos{
+  color: aqua;
+  box-shadow: 0 0 10px aqua;  
+}
+.actinídeos{
+  color: palevioletred;
+  box-shadow: 0 0 10px palevioletred;  
+}
+td:hover{
+  transform: scale(1.5);
+  backdrop-filter: (20px);
+
+}
+
+
